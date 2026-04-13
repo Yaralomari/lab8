@@ -1,0 +1,22 @@
+{% extends "bookmodule/layouts/base.html" %}
+
+{% block title %}Lab 8 Task 7{% endblock title %}
+
+{% block content %}
+<h1>Number of Students in Each City</h1>
+
+{% if data %}
+    <ul>
+        {% for item in data %}
+            <li>
+                <strong>City:</strong> {{ item.address__city }} <br>
+                <strong>Number of Students:</strong> {{ item.num_students }}
+            </li>
+            <hr>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>No data found.</p>
+{% endif %}
+
+{% endblock content %}

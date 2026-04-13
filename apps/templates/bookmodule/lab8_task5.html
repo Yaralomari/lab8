@@ -1,0 +1,16 @@
+{% extends "bookmodule/layouts/base.html" %}
+
+{% block title %}Lab 8 Task 5{% endblock title %}
+
+{% block content %}
+<h1>Books Statistics</h1>
+
+<ul>
+    <li><strong>Total Books:</strong> {{ data.total_books }}</li>
+    <li><strong>Total Price:</strong> {{ data.total_price }}</li>
+    <li><strong>Average Price:</strong> {{ data.avg_price }}</li>
+    <li><strong>Max Price:</strong> {{ data.max_price }}</li>
+    <li><strong>Min Price:</strong> {{ data.min_price }}</li>
+</ul>
+
+{% endblock content %}
